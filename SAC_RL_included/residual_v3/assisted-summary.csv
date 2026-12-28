@@ -1,0 +1,5 @@
+lesson,model,episodes,reach,pinch,lift,over_bin,release,placed
+release,base,4,0,0,0,0,2,1
+release,v3,4,0,0,0,0,3,3
+carry,base,4,0,0,0,0,0,1
+carry,v3,4,0,0,0,2,1,3

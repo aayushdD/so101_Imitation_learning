@@ -1,0 +1,5 @@
+model,phase,episodes,sustained_lifts,placements,reach,pinch,lift,over_bin,release
+v1,warm,168,49,0,,,,,
+v1,online,24,8,0,,,,,
+v2,warm,168,13,0,160.0,75.0,13.0,0.0,0.0
+v2,online,24,5,0,24.0,16.0,5.0,0.0,0.0
