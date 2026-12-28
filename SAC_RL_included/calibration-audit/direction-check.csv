@@ -1,0 +1,8 @@
+reversed_joint,median_rise_mm,median_gap_change_mm,median_pinch_x_mm,median_z_mm
+none,118.9,-16.93,178.88,-9.22
+shoulder_pan,118.9,-16.93,179.06,-9.22
+shoulder_lift,25.94,-16.93,119.49,-37.85
+elbow_flex,-186.02,-16.93,272.73,408.02
+wrist_flex,226.07,-16.93,334.47,185.1
+wrist_roll,119.01,-16.93,179.3,-9.24
+gripper,118.56,-0.0,177.43,-8.65

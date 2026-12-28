@@ -1,0 +1,47 @@
+
+#Use this to evaluate the model with only a single camera feed. 
+
+lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM0   --robot.cameras="{ front: {type: opencv, index_or_path: '/dev/video0', width: 640, height: 480, fps: 30} }"   --robot.id=my_awesome   --display_data=true   --dataset.repo_id=local/eval_run_external_cam   --dataset.single_task='Pick up the green cube'   --policy.path=/home/aayush/pretrained_modelv4
+
+
+
+lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM0   --robot.cameras="{ front: {type: opencv, index_or_path: '/dev/video2', width: 640, height: 480, fps: 30} }"   --robot.id=my_awesome   --display_data=true   --dataset.repo_id=local/eval_run_external_cam   --dataset.single_task='Pick up the red cube and place it in the bin'   --dataset.episode_time_s=1000000   --dataset.num_episodes=1   --policy.path=/home/aayush/project_files/pretrained_modelv2
+
+
+
+#When webcam feed becomes feed 0 and the policy is located in project_files folder
+
+lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM0   --robot.cameras="{ front: {type: opencv, index_or_path: '/dev/video0', width: 640, height: 480, fps: 30} }"   --robot.id=my_awesome   --display_data=true   --dataset.repo_id=local/eval_run_external_cam   --dataset.single_task='Pick up the red cube and place it in the bin'   --dataset.episode_time_s=1000000   --dataset.num_episodes=1   --policy.path=/home/aayush/project_files/jessi_clipped
+
+
+With jessi_clipped, use send_position2.py for demo. Use red cube.
+
+
+
+lerobot-record   --robot.type=so101_follower   --robot.port=/dev/ttyACM0   --robot.cameras="{ front: {type: opencv, index_or_path: '/dev/video0', width: 640, height: 480, fps: 30} }"   --robot.id=my_awesome   --display_data=true   --dataset.repo_id=local/eval_run_external_cam   --dataset.single_task='Pick up the red cube and place it in the bin'   --dataset.episode_time_s=1000000   --dataset.num_episodes=1   --policy.path=/home/aayush/project_files/bryan_clipped2
+
+
+
+To remove the saved directory
+
+
+rm -rf /home/aayush/.cache/huggingface/lerobot/local/eval_run_external_cam
+
+
+\begin{small}
+\begin{verbatim}
+python lerobot-record \
+  --robot.type=so101_follower \
+  --robot.cameras="{ front: {type: opencv, index_or_path: '/dev/video0', width: 640, height: 480, fps: 30} }" \
+  --robot.port=/dev/ttyACM0 \
+  --robot.id=my_awesome \
+  --display_data=true  \
+  --dataset.repo_id=local/eval_run_external_cam \
+  --dataset.single_task='Pick up the red cube and place it in the bin' \
+   --dataset.episode_time_s=1000000 \
+  --dataset.num_episodes=1 \
+   --policy.path=/home/aayush/project_files/bryan_clipped2 \
+  --save_freq=5000 \
+  --eval_freq=5000
+\end{verbatim}
+\end{small}

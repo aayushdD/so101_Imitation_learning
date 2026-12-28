@@ -1,0 +1,4 @@
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+online 12 13297 4 15.537 14.67 5.56 0 0 0 19.7
+online 24 14209 10 31.264 10.12 50.41 21 10 0 39.7

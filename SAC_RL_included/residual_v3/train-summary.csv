@@ -1,0 +1,7 @@
+phase,episodes,reach,pinch,lift,over_bin,release,placed
+release,16,0,0,0,0,8,8
+carry,16,0,0,0,0,0,2
+lift,16,0,0,0,0,0,0
+approach,16,0,10,1,1,1,1
+cached,96,83,23,2,0,0,0
+live,36,33,15,7,4,2,3

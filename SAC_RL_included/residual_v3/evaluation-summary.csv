@@ -1,0 +1,9 @@
+split,model,episodes,reach,pinch,lift,over_bin,release,placed
+test,base,4,2,0,0,0,0,0
+test,v1,4,1,1,0,0,0,0
+test,v2,4,3,1,0,0,0,0
+test,v3,4,1,0,0,0,0,0
+train,base,2,2,0,0,0,0,0
+train,v1,2,2,2,1,0,0,0
+train,v2,2,2,0,0,0,0,0
+train,v3,2,0,0,0,0,0,0

@@ -1,0 +1,5 @@
+Reducing the number of VLM layers to 16 ...
+Loading weights from local directory
+169 [5, 0, np.float64(64.223), np.float64(95.84), 83, 76, 1, 47, 74, 84, 121, 168] max feature delta 0.1423488093532371
+175 [9, 0, np.float64(2.118), np.float64(8.45), 0, 0, 0, 115, -1, -1, -1, -1] max feature delta 2.028197203364744
+191 [3, 0, np.float64(53.95), np.float64(163.06), 101, 94, 1, 47, 63, 73, 124, -1] max feature delta 0.0035633778164397834
